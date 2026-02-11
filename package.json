@@ -1,0 +1,21 @@
+{
+  "name": "hrapp-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "server.cjs",
+  "scripts": {
+    "start": "node server.cjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "engines": {
+    "node": ">=20 <23",
+    "bun": "ignore",
+    "npm": ">=7"
+  },
+  "dependencies": {
+    "json-server": "^0.17.4"
+  }
+}
